@@ -1,0 +1,39 @@
+# ── Web Framework ──────────────────────────────────────────────
+fastapi==0.115.0
+uvicorn[standard]==0.30.0
+python-multipart==0.0.9
+
+# ── LangChain — let pip resolve versions automatically ─────────
+langchain-text-splitters
+langchain-community
+langchain-groq
+
+# ── Groq client ────────────────────────────────────────────────
+groq
+
+# ── Embeddings (local, free) ───────────────────────────────────
+sentence-transformers
+
+# ── Vector Store (local, free) ─────────────────────────────────
+chromadb
+
+# ── PDF Parsing ────────────────────────────────────────────────
+pymupdf
+
+# ── Database ───────────────────────────────────────────────────
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# ── Auth ───────────────────────────────────────────────────────
+python-jose[cryptography]
+passlib[bcrypt]
+bcrypt==4.0.1
+
+# ── Config ─────────────────────────────────────────────────────
+pydantic-settings
+python-dotenv
+
+# ── Utils ──────────────────────────────────────────────────────
+aiofiles
+httpx
